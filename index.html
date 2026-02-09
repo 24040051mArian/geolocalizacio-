@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Geolocalización</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Leaflet CSS (mapas) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🌍 Geolocalización</h1>
+    <p>Sitio informativo con mapa interactivo</p>
+</header>
+
+<nav>
+    <a href="#geo">¿Qué es?</a>
+    <a href="#tipos">Tipos</a>
+    <a href="#apps">Aplicaciones</a>
+    <a href="#api">API</a>
+    <a href="#mapa">Mapa</a>
+</nav>
+
+<section id="geo">
+    <h2>¿Qué es la geolocalización?</h2>
+    <p>
+        La geolocalización es la tecnología que permite identificar la ubicación
+        geográfica de un dispositivo mediante GPS, redes Wi-Fi, direcciones IP
+        o redes móviles.
+    </p>
+</section>
+
+<section id="tipos">
+    <h2>Tipos de geolocalización más utilizados</h2>
+    <ul>
+        <li>GPS</li>
+        <li>Wi-Fi</li>
+        <li>Dirección IP</li>
+        <li>Red celular</li>
+        <li>Bluetooth</li>
+    </ul>
+</section>
+
+<section id="apps">
+    <h2>Aplicaciones que usan geolocalización</h2>
+    <ol>
+        <li>Google Maps</li>
+        <li>Uber</li>
+        <li>WhatsApp</li>
+        <li>Instagram</li>
+        <li>Pokémon GO</li>
+    </ol>
+</section>
+
+<section id="api">
+    <h2>¿Qué es una API?</h2>
+    <p>
+        Una API (Application Programming Interface) permite que diferentes
+        aplicaciones se comuniquen entre sí y compartan información.
+    </p>
+
+    <h3>¿Cómo se genera una clave API?</h3>
+    <p>
+        Se crea una cuenta en la plataforma del servicio, se genera un proyecto
+        y se obtiene una clave que se usa dentro del código.
+    </p>
+</section>
+
+<section id="mapa">
+    <h2>Tipos de ubicación - Mapa</h2>
+    <div id="map"></div>
+</section>
+
+<footer>
+    <p>Proyecto escolar - Geolocalización</p>
+</footer>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
